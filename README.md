@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/34348656/README.md)
 <img src="./resources/IMG_2032_Original.JPG" width="200" align="right" alt="Hayato Higuchi" />
 
 # 樋口 颯人（Higuchi Hayato）
