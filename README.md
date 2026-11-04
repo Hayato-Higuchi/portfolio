@@ -1,5 +1,3 @@
-<img src="./resources/IMG_2032_Original.JPG" width="200" align="right" alt="Hayato Higuchi" />
-
 # 樋口 颯人（Higuchi Hayato）
 
 **量子アルゴリズム研究者 / Quantum Algorithm Researcher — 株式会社QunaSys**
