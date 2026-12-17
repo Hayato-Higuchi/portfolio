@@ -79,7 +79,7 @@
 | [Higuchi et al2023 code](./Higuchi%20et%20al2023%20code/) | 6次元無衝突 Boltzmann–Maxwell 方程式の量子計算アルゴリズムのうち、Boltzmann ソルバーの量子回路（Encoding → Propagation → Integration）を構築するコード（Python / Qiskit） | [arXiv:2306.05967](https://arxiv.org/abs/2306.05967) |
 
 ## Research Experience
-### Position: Researcher, QunaSys Inc.
+### Position: Senior Researcher, QunaSys Inc.
 ### *2025.4 ~*
 **流体・プラズマシミュレーションのための誤り耐性量子コンピュータ向け量子アルゴリズムの研究開発**
 > - *株式会社QunaSys Quantum Innovation 部*
