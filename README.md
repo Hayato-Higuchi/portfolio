@@ -165,6 +165,8 @@
 - **Other:** `競技かるたA級5段` `美味しいお店探し`
 
 ## Presentations
+
+本人の登壇に加え、共著発表も掲載しています。主催者資料等で役割を確認できたものは、本人登壇と共著を区別しています。今後の登壇予定は末尾に分けています。
 ### 国際学会・シンポジウム等における発表
 > - Higuchi, H, and A. Yoshikawa, Electron acceleration mechanism in "ionospheric polarized Poleward Boundary Intensification": A new validation with 3-dimensional fluid electron acceleration simulators, American Geophysical Union Fall Meeting 2021, 2021.12.13, Poster
 > - Higuchi, H, J. W. Pedersen and A. Yoshikawa, Quantum numerical computation of the classical kinetic equation by quantum computer: new method for the Boltzmann equation in 6D collisionless plasma, the 35th URSI General Assembly and Scientific Symposium 2023 SAPPORO, 2023.8.25, Oral
@@ -180,8 +182,10 @@
 > - Higuchi, H, Y. Ito, K. Sakamoto, K. Fujii, J. W. Pedersen, A. Yoshikawa, A Quantum Algorithm for Nonlinear Electromagnetic Fluid Dynamics via Koopman-von Neumann Linearization: 1D Numerical Evaluation using Qulacs, IEEE International Conference on Quantum Software (QSW 2025), 2025.7.7, Oral
 > - (Invited) Higuchi, H, Y. Ito, K. Sakamoto, K. Fujii, J. W. Pedersen, A. Yoshikawa, A Quantum Algorithm for Nonlinear Electromagnetic Fluid Dynamics via Koopman-von Neumann Linearization: 2D Numerical Validation with Qulacs, 51st European Physical Society Conference on Plasma Physics, Quantum Computing for Plasma Physics Satellite Meeting, 2025.7.12, Oral
 > - Kawakami, K., A. Yoshikawa, K. Fukazawa, H. Higuchi, Modeling of the Nonlinear Evolution of Ionospheric Alfven Resonator Using Multi-Fluid MHD Simulation, American Geophysical Union Fall Meeting 2025, 2025.12.15-19, Oral
+> - Yuki Ito, Hayato Higuchi, Kazuki Sakamoto, Keisuke Fujii, Akimasa Yoshikawa, A Quantum Algorithm for Nonlinear Electromagnetic Fluid Dynamics via Koopman-von Neumann Linearization, QIP 2026 (Riga), 2026.1.27, Poster (co-author) — [Program, Poster Session 2 #44](https://qip2026.lu.lv/programme/poster-sessions/)
 > - Zhu, M, H. Higuchi, S. Tsutsui, H. Iwakiri, S.-Y. Tseng, N. Sueishi, Fixing Divergence in Carleman Linearization via Analytical Continuation, APS Global Physics Summit 2026 (Virtual), 2026.3.18, Oral
 > - Higuchi, H, Y. Ito, K. Sakamoto, K. Fujii, A. Yoshikawa, A Quantum Algorithm for Nonlinear Electromagnetic Fluid Dynamics via Koopman-von Neumann Linearization, APS Global Physics Summit 2026, 2026.3.19, Poster
+> - Yuki Ito, Hayato Higuchi, Kazuki Sakamoto, Keisuke Fujii, Akimasa Yoshikawa, A Quantum Algorithm for Nonlinear Electromagnetic Fluid Dynamics via Koopman-von Neumann Linearization, Quantum Innovation 2026 (Nagoya), 2026.12.8–11 (conference dates), Poster (co-author) — [Presentation record](https://sites.google.com/view/yuki-itoh-website/%E3%83%9B%E3%83%BC%E3%83%A0)
 
 ### 国内学会・シンポジウム等における発表
 > - 樋口颯人, 電離層分極型PBIにおける3次元運動論的電子加速シミュレーションと新加速モデルの構築に向けて, 宇宙地球惑星科学若手会夏の学校2020, 2020.9.3, 口頭
@@ -207,26 +211,34 @@
 > - 溝上雄大, 樋口颯人, 吉川顕正, 2流体プラズマモデルへのテンソルネットワーク法応用に向けて, 第156回地球電磁気・地球惑星圏学会総会・講演会, 2024.11.25, ポスター
 > - 川上航典, 吉川顕正, 深沢圭一郎, 樋口颯人, 2次元ideal MHDシミュレーションによるIAR領域における低プラズマ密度領域の再現 ―ポンデロモチーブ力の評価―, 第156回地球電磁気・地球惑星圏学会総会・講演会, 2024.11.27, 口頭
 > - 樋口颯人, J. W. Pedersen, 豊泉喜一郎, 吉川耕司, 黄海仲星, 吉川顕正, 宇宙プラズマシミュレーションの量子コンピューティング：計算複雑性の改善と陽解クーラン条件の大幅な緩和, STEシミュレーション研究会, 2024.12.24, 口頭
+> - 樋口颯人, フェロー活動報告（個別演題の公表なし）, 九州大学 令和6年度量子フェローシップ・K2SPRING量子ユニット会議, 2025.2.20, 口頭（本人、プログラム掲載） — [主催者プログラム](https://kyushu-quanta.com/2024/12/27/%E4%BB%A4%E5%92%8C%EF%BC%96%E5%B9%B4%E5%BA%A6%E9%87%8F%E5%AD%90%E3%83%95%E3%82%A7%E3%83%AD%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%83%BBk2spring%E9%87%8F%E5%AD%90%E3%83%A6%E3%83%8B%E3%83%83%E3%83%88-2/)
 > - (Invited) 樋口颯人, 伊藤優輝, 坂本一樹, 藤井啓祐, 吉川顕正, Koopman-von Neumann線形化した非線形電磁流体力学の量子アルゴリズム, 第２回Quantum CAE研究会, 2025.5.8, 口頭
 > - 川上航典, 吉川顕正, 深沢圭一郎, 樋口颯人, 2次元多流体プラズマシミュレーションを用いたIAR高度における密度構造の非線形発展, 日本地球惑星科学連合2025年大会, 2025.5.29, 口頭
 > - 伊藤優輝, 樋口颯人, 坂本一樹, 藤井啓祐, 吉川顕正, Koopman-von Neumann線形化を用いた非線形プラズマ流体シミュレーションのための量子アルゴリズム, 第15回量子ソフトウェア研究発表会, 2025.6.26, 口頭
 > - 樋口颯人, 量子コンピューティングの最前線と企業研究者の働き方, 宇宙地球惑星科学若手会夏の学校2025, 2025.8.28, 口頭
+> - 上野和雅, 李泰憲, 樋口颯人, 菅野恵太, 流体シミュレーションのための量子回路実装の実証, 第82回Q-LEAP量子AIセミナー, 2025.9.16, 招待講演（共著。登壇：上野和雅） — [開催報告](https://qleap-qai.jp/seminar/post-3066982.html)・[発表記録](https://kazumasa-ueno.github.io/k_ueno/publications/)
 > - 樋口颯人, 伊藤優輝, 坂本一樹, 藤井啓祐, 吉川顕正, Koopman-von Neumann線形化された非線形電磁流体力学系の量子アルゴリズム, 日本機械学会第38回計算力学講演会(CMD2025), 2025.9.25, 口頭
 > - Zhu, M, H. Higuchi, S.-Y. Tseng, S. Tsutsui, N. Sueishi, H. Iwakiri, Fixing Divergence in Carleman Linearization via Analytical Continuation, 第16回量子ソフトウェア研究発表会, 2025.10.23, 口頭
 > - 上野和雅, 李泰憲, 樋口颯人, 菅野恵太, 格子ボルツマン法に基づく流体シミュレーションのための量子回路実装, 第16回量子ソフトウェア研究発表会, 2025.10.23, 口頭
 > - 川上航典, 吉川顕正, 深沢圭一郎, 樋口颯人, 非線形アンペール力による低プラズマ密度領域の形成と位相混合: IAW発展への寄与, 第158回地球電磁気・地球惑星圏学会総会・講演会, 2025.11.26, 口頭
 > - 樋口颯人, 伊藤優輝, 坂本一樹, 藤井啓祐, J. W. Pedersen, 吉川顕正, Koopman-von Neumann線形化を用いた非線形電磁流体力学のための量子アルゴリズム, 第158回地球電磁気・地球惑星圏学会総会・講演会, 2025.11.27, 口頭
-> - 上野和雅, 李泰憲, 菅野恵太, 樋口颯人, 格子ボルツマン法に基づく流体シミュレーションのための量子回路実装, 第39回数値流体力学シンポジウム, 2025.12.17, 口頭
+> - 上野和雅, 李泰憲, 菅野恵太, 樋口颯人, 格子ボルツマン法に基づく流体シミュレーションのための量子回路実装, 第39回数値流体力学シンポジウム, 2025.12.17, 口頭（登壇：樋口颯人） — [JAXA成果報告](https://www.jss.jaxa.jp/ar/j2025/29989/)
 > - 樋口颯人, 伊藤優輝, 坂本一樹, 藤井啓祐, 吉川顕正, Koopman-von Neumann線形化された非線形電磁流体力学系の量子アルゴリズム, 第39回数値流体力学シンポジウム, 2025.12.17, 口頭
 > - 川上航典, 吉川顕正, 深沢圭一郎, 樋口颯人, dipole座標系における保存形MHDシミュレーションの開発, STEシミュレーション研究会・モデル研究会「太陽地球圏環境予測のためのモデル研究の展望」, 2026.3.9-11, 口頭
 > - 樋口颯人, 音響解析のための量子固有モード推定アルゴリズム, 第3回Quantum CAE研究会, 2026.5.7, 口頭
 > - Kawakami, K., A. Yoshikawa, K. Fukazawa, H. Higuchi, Development of a 3D Nonlinear MHD Simulation in Dipole Coordinates, 日本地球惑星科学連合2026年大会（JpGU-AGU Joint Meeting 2026）, 2026.5.26, ポスター
+> - 伊藤優輝, 樋口颯人, 坂本一樹, 藤井啓祐, 吉川顕正, A Quantum Algorithm for Nonlinear Electromagnetic Fluid Dynamics via Koopman-von Neumann Linearization, 第35回量子情報関西Student Chapter, 2026.7.27, ポスター（共著） — [開催日程](https://sites.google.com/site/qikansai/past/%E7%AC%AC35%E5%9B%9E)・[発表記録](https://sites.google.com/view/yuki-itoh-website/%E3%83%9B%E3%83%BC%E3%83%A0)
 > - 樋口颯人, 佐藤勇気, 丹後秀一, 菅野恵太, 筒井翔一郎, 量子コンピュータによる音響解析に向けた固有モード取得の量子アルゴリズム, 日本機械学会第39回計算力学講演会(CMD2026), 2026.9.14, 口頭
+> - 川上航典, 吉川顕正, 深沢圭一郎, 樋口颯人, Dipole座標系におけるHLL型解法を用いたideal MHDシミュレーションの開発, STEシミュレーション研究会・モデル研究会 合同研究集会（広島大学）, 2026.9.25, 口頭（共著、プログラム掲載） — [主催者プログラム](https://home.hiroshima-u.ac.jp/miyoshi/ISEEJointWorkshop2026/)
 > - 樋口颯人, ピッチ発表, NEDO量子キャラバン in 福岡「量子ば、知っとーと？ - 福岡で出会う、未来の可能性」, 2026.10.8, ピッチ
 > - (Invited) 樋口颯人, 量子コンピューティングの現状と流体・プラズマシミュレーションへの応用可能性, ムーンショット型研究開発事業 目標10 小澤プロジェクト 課題1-4 第4回課題検討会, 2026.10.21, 口頭
-> - 菅野恵太, 上野和雅, 樋口颯人, 岡本守正, 吉鶴祐耶, 石丸亮哉, 高木永遠, 坂元賢太郎, カールマン線形化ボルツマン法を用いた非線形1次元流体の量子回路シミュレーション, 第19回量子ソフトウェア研究発表会, 2026.11.6, 口頭（予定）
-> - 川上航典, 吉川顕正, 深沢圭一郎, 樋口颯人, Self-Preconditioning for Inertial Alfvén Wave Development through Shear Alfvén Wave Propagation, 第160回地球電磁気・地球惑星圏学会総会・講演会, 2026.11.9, 口頭（予定）
-> - 川上航典, 吉川顕正, 深沢圭一郎, 樋口颯人, Development of Nonlinear ideal MHD Simulation in Dipole Coordinate with Characteristic Boundary Conditions, 第160回地球電磁気・地球惑星圏学会総会・講演会, 2026.11.10, ポスター（予定）
+> - 菅野恵太, 上野和雅, 樋口颯人, 岡本守正, 吉鶴祐耶, 石丸亮哉, 高木永遠, 坂元賢太郎, カールマン線形化ボルツマン法を用いた非線形1次元流体の量子回路シミュレーション, 第19回量子ソフトウェア研究発表会, 2026.11.6, 口頭（共著、プログラム掲載） — [主催者プログラム](https://www.ipsj.or.jp/kenkyukai/event/qs19.html)
+> - 川上航典, 吉川顕正, 深沢圭一郎, 樋口颯人, Self-Preconditioning for Inertial Alfvén Wave Development through Shear Alfvén Wave Propagation, 第160回地球電磁気・地球惑星圏学会総会・講演会, 2026.11.9, 口頭（共著、プログラム掲載） — [主催者プログラム](https://secure101.jtbcom.co.jp/sgepss2026/session/html/program/pdf/R006all.pdf#page=14)
+> - 川上航典, 吉川顕正, 深沢圭一郎, 樋口颯人, Development of Nonlinear ideal MHD Simulation in Dipole Coordinate with Characteristic Boundary Conditions, 第160回地球電磁気・地球惑星圏学会総会・講演会, 2026.11.10, ポスター（共著、プログラム掲載） — [主催者プログラム](https://sgepss.org/meeting/SGEPSS2026_program.pdf#page=33)
+> - 白波瀬利子, 遠藤克浩, 樋口颯人, 木原尚, 久谷雄一, 量子計算に向けた非定常流体解析手法の構築, 日本航空宇宙学会西部支部講演会（2026）, 2026.11.20, 口頭（共著。プログラム上の登壇者：白波瀬利子） — [主催者プログラム（JSASS-2026-S016）](https://branch.jsass.or.jp/west/wp-content/uploads/sites/26/2026/11/80367a17f276a354e8fef19672057ef0.pdf#page=1)
+
+### 今後の講演予定
+> - 樋口颯人, Quantum CAE: Research Trends and Hardware Requirements, 九州大学IMI「量子誤り訂正理論の表現論的アプローチと量子人材育成」（2026a034）, 2026.12.18, 口頭（登壇予定、15:00–15:30 JST） — [主催者プログラム](https://joint.imi.kyushu-u.ac.jp/post-20937/)
 
 ## Other Experience
 <details>
@@ -253,4 +265,4 @@
 </details>
 
 ***
-*Last updated: 2026.11*
+*Last updated: 2026.12*
