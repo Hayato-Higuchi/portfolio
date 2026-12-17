@@ -88,6 +88,10 @@
 > - 解析接続による Carleman 線形化の発散の解消：[arXiv:2607.05873](https://arxiv.org/abs/2607.05873)
 > - 量子 CAE：音響解析に向けた固有モード取得の量子アルゴリズム（豊田中央研究所・トヨタシステムズとの共同研究）
 
+### *2026.11 ~*
+**産業技術総合研究所（産総研）G-QuAT 量子アプリケーションチームに出向**
+> - 株式会社QunaSysから、産総研 量子・AI融合技術ビジネス開発グローバル研究センター（G-QuAT）の[量子アプリケーションチーム](https://unit.aist.go.jp/g-quat/ja/groups/qat.html)に出向。
+
 ### Position: Graduate student (M.Sc. / Ph.D.), Space-Earth Electromagnetism Laboratory, Kyushu University
 ### *2024.10 ~ 12*
 **カリフォルニア大学バークレー校宇宙科学研究所にて太陽プラズマシミュレーションの研究滞在**
